@@ -107,3 +107,31 @@ button:hover {
 button:active {
   transform: scale(0.95);
 }
+
+body {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.icons-social a {
+  color: inherit;
+}
+
+.dark-mode .icons-social a {
+  color: #64b5f6;
+}
+
+.dark-mode button {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffd54f;
+}
+
+.dark-mode main {
+  background-color: black;
+}
